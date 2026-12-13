@@ -1,6 +1,6 @@
 # julec IR
 
-IR version: [`8fb0076e71`](https://github.com/julelang/jule/tree/8fb0076e71dc72d05bad3fe598ead57553f113b4)
+IR version: [`1f37445c9e`](https://github.com/julelang/jule/tree/1f37445c9e9740cdcc7680a9f5f0ffa3c73e3d6c)
 
 [See more information](https://manual.jule.dev/getting-started/installation/compiling-from-source/compile-from-ir)
 
